@@ -16,4 +16,4 @@ nrfjprog -r -f NRF51
 exit
 
 * This produce file object s130 softdevice and $1 param = hex produce from make nrf51422_xxac_s130.hex, this is in _build  folder
-* need put into _build s130_nrf51_2.0.0_softdevice.hex,  now execute ./namescript.sh nrf51422_xxac_s130.hex 
+* need put into _build s130_nrf51_2.0.0_softdevice.hex,  now execute (su or sudo)./namescript.sh nrf51422_xxac_s130.hex 
