@@ -1,5 +1,7 @@
 # TOOLS NRF
  We need GNU toolchain arm-none-eabi-gcc, make, nrf5x SDK (examples and api), inside SDK/components/toolchain/gcc a file with the path of toolchain (file makefile.posix) and export gcc.../bin to execute this compiler from everywhere.
+
+You must also go down Jlink from segger ( I down JLink_linux x64 rpm)
 * export path toolchain,  mergehex, nrfjprog (this two files going from SDK) in my case there are in Escritorio
    export PATH=$PATH:/home/toli/Escritorio/mergehex    and   export PATH=$PATH:/home/toli/Escritorio/nrfjprog
 * file Makefile.posix with version correct of toolchain and path. 
